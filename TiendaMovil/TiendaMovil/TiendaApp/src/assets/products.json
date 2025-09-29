@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "iPhone 14 Pro", "price": 4500000 },
+  { "id": 2, "name": "Samsung Galaxy S23", "price": 3800000 },
+  { "id": 3, "name": "Motorola G54", "price": 950000 }
+]
